@@ -1,6 +1,3 @@
-# sait
-sait dlya probnikov
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
